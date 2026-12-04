@@ -5,7 +5,7 @@ $(document).ready(function(){
 		$('#noah div').stop().clearQueue().toggleClass('hehe');
 		//$('#noah div span').css({'display':'inline'});
 		$('#where p').css({'color':'#fff'})
-		$('body').css({'backgroundImage':'url(img/background.jpg)', 'backgroundSize':'cover', 'backgroundRepeat':'no-repeat'});
+		$('body').css({'backgroundImage':'url(img/sankt_blood_cathedral.jpeg)', 'backgroundSize':'cover', 'backgroundRepeat':'no-repeat'});
 	},function(){
 		$('#noah div').css({'width':'130px'});
 		$('#noah div').stop().clearQueue().removeClass();
